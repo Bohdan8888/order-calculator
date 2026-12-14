@@ -1,0 +1,13 @@
+{
+  "name": "order-calculator",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite src",
+    "build": "vite build src --base=./ --outDir ../dist --emptyOutDir",
+    "preview": "vite preview src --outDir ../dist"
+  },
+  "devDependencies": {
+    "vite": "6.4.5"
+  }
+}
